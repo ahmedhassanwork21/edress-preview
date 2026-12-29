@@ -1,0 +1,1910 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edress — معاينة المتجر الكامل (20 منتج تجريبي)</title>
+  <meta name="description" content="Edress متجر إلكتروني في مصر — معاينة تفاعلية لتشكيلة من 10 منتجات رخام هاند ميد و10 قطع أثاث صغيرة (ترابيزات وكراسي).">
+  <meta name="theme-color" content="#8A6A28">
+  <meta property="og:title" content="Edress | منتجات رخام هاند ميد وقطع أثاث صغيرة">
+  <meta property="og:description" content="تصفح 20 منتج تجريبي (10 رخام هاند ميد + 10 ترابيزات وكراسي) وجرّب السلة والطلب عبر واتساب.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ahmedhassanwork21.github.io/edress-preview/">
+  <meta property="og:image" content="https://ahmedhassanwork21.github.io/edress-preview/assets/edress-avatar-light.png">
+  <link rel="icon" type="image/svg+xml" href="./assets/edress-mark.svg">
+
+  <style>
+    :root {
+      --bg-canvas: #F7F4EE;
+      --bg-pure: #FFFFFF;
+      --bg-alabaster: #FAF8F4;
+      --bg-champagne: #F2ECE0;
+      --bg-ivory: #FBF9F5;
+      --ink-primary: #1A1916;
+      --ink-secondary: #434039;
+      --ink-muted: #5E5A52;
+      --gold-deep: #8A6A28;
+      --gold-mid: #B89650;
+      --gold-hairline: rgba(138, 106, 40, 0.22);
+      --gold-hairline-strong: rgba(138, 106, 40, 0.46);
+      --gold-tint: rgba(184, 150, 80, 0.08);
+    }
+    /* Edress Marble Atelier — Shopify Online Store 2.0 */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --font-ar: "Segoe UI", "Dubai", "Noto Sans Arabic", "Geeza Pro", "SF Pro Arabic", "Tahoma", "Arial", sans-serif;
+  --font-latn: "Segoe UI", "SF Pro Text", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --font-brand: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif;
+  --font-body: var(--font-ar);
+  --error-ink: #8E2C23;
+  --error-bg: #FCF3F2;
+  --error-border: rgba(142, 44, 35, 0.35);
+  --success-ink: #245B3B;
+  --success-bg: #F1F8F3;
+  --success-border: rgba(36, 91, 59, 0.32);
+  --sheet-max: 1440px;
+  --content-max: 1220px;
+  --header-h: 76px;
+  --radius-xs: 2px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html[dir="ltr"] {
+  --font-body: var(--font-latn);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-h) + 24px);
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+.ltr-token {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline-block;
+}
+
+.brand-wordmark {
+  font-family: var(--font-brand);
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline-block;
+  letter-spacing: 0.08em;
+  font-weight: 400;
+  padding-inline: 0.08em;
+}
+
+.site-logo .brand-wordmark {
+  padding-inline: 0;
+}
+
+.page-sheet {
+  width: 100%;
+  max-width: var(--sheet-max);
+  margin-inline: auto;
+  background-color: var(--bg-pure);
+  border-inline: 1px solid var(--gold-hairline);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-sheet main {
+  flex: 1 0 auto;
+}
+
+@media (min-width: 1460px) {
+  body {
+    padding: 16px;
+  }
+  .page-sheet {
+    border: 1px solid var(--gold-hairline-strong);
+  }
+}
+
+.skip-link {
+  position: fixed;
+  top: 12px;
+  inset-inline-start: 12px;
+  z-index: 1200;
+  padding: 10px 18px;
+  background-color: var(--ink-primary);
+  color: var(--bg-pure);
+  text-decoration: none;
+  border: 1px solid var(--gold-mid);
+  border-radius: var(--radius-xs);
+  transform: translateY(-160%);
+  transition: transform 0.2s var(--ease-out);
+}
+
+.skip-link:focus-visible {
+  transform: translateY(0);
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold-deep);
+  outline-offset: 3px;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--content-max);
+  margin-inline: auto;
+  padding-inline: clamp(18px, 4.5vw, 56px);
+}
+
+/* Announcement Bar */
+.announcement-bar {
+  background-color: var(--ink-primary);
+  color: #FAF8F4;
+  font-size: 0.86rem;
+  text-align: center;
+  padding: 9px 16px;
+  border-bottom: 1px solid var(--gold-mid);
+}
+
+.announcement-bar a {
+  color: #F2DEC0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 900;
+  height: var(--header-h);
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--gold-hairline);
+}
+
+.site-header.is-scrolled {
+  border-bottom-color: var(--gold-hairline-strong);
+}
+
+.header-inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.site-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  text-decoration: none;
+  color: var(--ink-primary);
+  flex-shrink: 0;
+}
+
+.site-logo img.logo-upload {
+  max-height: 44px;
+  width: auto;
+  object-fit: contain;
+}
+
+.logo-mark {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+}
+
+.logo-lockup-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.site-logo .brand-wordmark {
+  font-size: 1.5rem;
+  letter-spacing: 0.12em;
+}
+
+.logo-sub {
+  margin-top: 4px;
+  font-size: 0.65rem;
+  color: var(--gold-deep);
+  font-weight: 600;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 2vw, 28px);
+}
+
+.nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+  padding-block: 8px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link[aria-current="page"] {
+  color: var(--gold-deep);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.icon-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border: 1px solid var(--gold-hairline);
+  border-radius: var(--radius-xs);
+  background: var(--bg-pure);
+  color: var(--ink-primary);
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.icon-btn:hover {
+  border-color: var(--gold-deep);
+  color: var(--gold-deep);
+}
+
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  inset-inline-end: -6px;
+  min-width: 19px;
+  height: 19px;
+  padding-inline: 4px;
+  border-radius: 999px;
+  background-color: var(--gold-deep);
+  color: #FFFFFF;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 19px;
+  text-align: center;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+.menu-icon-close {
+  display: none;
+}
+
+.menu-toggle[aria-expanded="true"] .menu-icon-open {
+  display: none;
+}
+
+.menu-toggle[aria-expanded="true"] .menu-icon-close {
+  display: block;
+}
+
+.nav-backdrop {
+  display: none;
+}
+
+/* Search Drawer Bar */
+.search-bar-panel {
+  border-bottom: 1px solid var(--gold-hairline-strong);
+  background-color: var(--bg-ivory);
+  padding-block: 14px;
+}
+
+.search-bar-panel[hidden] {
+  display: none;
+}
+
+.search-form-inline {
+  display: flex;
+  gap: 10px;
+  max-width: 680px;
+  margin-inline: auto;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 48px;
+  padding: 12px 24px;
+  border-radius: var(--radius-xs);
+  font-size: 0.96rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-decoration: none;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background-color 0.2s var(--ease-out), color 0.2s var(--ease-out), border-color 0.2s var(--ease-out);
+}
+
+.btn-primary {
+  background-color: var(--ink-primary);
+  color: #FFFFFF;
+  border-color: var(--ink-primary);
+}
+
+.btn-primary:hover {
+  background-color: var(--gold-deep);
+  border-color: var(--gold-deep);
+}
+
+.btn-gold {
+  background-color: var(--gold-deep);
+  color: #FFFFFF;
+  border-color: var(--gold-deep);
+}
+
+.btn-gold:hover {
+  opacity: 0.9;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--ink-primary);
+  border-color: var(--gold-hairline-strong);
+}
+
+.btn-outline:hover {
+  border-color: var(--gold-deep);
+  color: var(--gold-deep);
+  background-color: var(--gold-tint);
+}
+
+.btn-sm {
+  min-height: 40px;
+  padding: 8px 16px;
+  font-size: 0.89rem;
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.btn-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.text-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  border: 0;
+  border-bottom: 1px solid var(--gold-mid);
+  background: transparent;
+  color: var(--gold-deep);
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.text-action:hover {
+  color: var(--ink-primary);
+  border-bottom-color: var(--ink-primary);
+}
+
+/* Sections */
+.section {
+  padding-block: clamp(56px, 7.5vw, 104px);
+  border-bottom: 1px solid var(--gold-hairline);
+}
+
+.section-alabaster {
+  background-color: var(--bg-alabaster);
+}
+
+.section-champagne {
+  background-color: var(--bg-champagne);
+}
+
+.section-heading {
+  margin: 0 0 16px;
+  font-size: clamp(1.7rem, 3vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.28;
+  color: var(--ink-primary);
+}
+
+.section-lead {
+  margin: 0;
+  max-width: 60ch;
+  color: var(--ink-muted);
+  font-size: 1.03rem;
+}
+
+.brass-rule {
+  width: 48px;
+  height: 1.5px;
+  background-color: var(--gold-mid);
+  margin-bottom: 20px;
+}
+
+/* Split Hero */
+.hero {
+  background-color: var(--bg-ivory);
+  border-bottom: 1px solid var(--gold-hairline);
+}
+
+.hero-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
+  min-height: min(680px, calc(100svh - var(--header-h)));
+}
+
+.hero-copy-pane {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 28px;
+  padding-block: clamp(40px, 5vw, 68px);
+  padding-inline-start: clamp(20px, 5vw, 72px);
+  padding-inline-end: clamp(20px, 4.5vw, 60px);
+}
+
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--gold-deep);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.hero-eyebrow::before {
+  content: "";
+  width: 28px;
+  height: 1px;
+  background-color: var(--gold-mid);
+}
+
+.hero-main {
+  width: 100%;
+  max-width: 560px;
+}
+
+.hero-title {
+  margin: 0 0 22px;
+  font-size: clamp(2rem, 3.9vw, 3.35rem);
+  font-weight: 700;
+  line-height: 1.28;
+  color: var(--ink-primary);
+}
+
+.hero-description {
+  margin: 0 0 30px;
+  font-size: clamp(1rem, 1.28vw, 1.1rem);
+  color: var(--ink-secondary);
+  max-width: 52ch;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hero-foot-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--gold-hairline);
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+}
+
+.hero-media-pane {
+  min-width: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-champagne);
+  border-inline-start: 1px solid var(--gold-hairline);
+}
+
+.hero-photo-wrap {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 440px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-photo-wrap img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 80%;
+}
+
+.marble-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 28px;
+  text-align: center;
+  color: var(--gold-deep);
+  background-color: var(--bg-ivory);
+  background-image:
+    linear-gradient(126deg, rgba(255, 255, 255, 0.88) 0%, transparent 48%),
+    linear-gradient(108deg, transparent 42%, rgba(184, 150, 80, 0.14) 43%, transparent 44.6%),
+    linear-gradient(142deg, transparent 66%, rgba(138, 106, 40, 0.09) 67%, transparent 68.4%);
+}
+
+.hero-caption-bar {
+  padding: 12px clamp(18px, 3vw, 28px);
+  background-color: var(--bg-pure);
+  border-top: 1px solid var(--gold-hairline);
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* About */
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  gap: clamp(30px, 5vw, 72px);
+  align-items: start;
+}
+
+.about-body {
+  display: grid;
+  gap: 16px;
+  max-width: 64ch;
+  color: var(--ink-secondary);
+}
+
+.about-body p {
+  margin: 0;
+}
+
+.facts-list {
+  margin: 30px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--gold-hairline-strong);
+  border-bottom: 1px solid var(--gold-hairline);
+}
+
+.fact-row {
+  padding: 18px 0;
+  padding-inline-end: 18px;
+}
+
+.fact-row + .fact-row {
+  border-inline-start: 1px solid var(--gold-hairline);
+  padding-inline-start: 18px;
+}
+
+.fact-label {
+  margin: 0 0 6px;
+  font-size: 0.84rem;
+  color: var(--gold-deep);
+  font-weight: 600;
+}
+
+.fact-value {
+  margin: 0;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+/* Architectural Index Rows (Plinth) */
+.section-top-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px 36px;
+  margin-bottom: clamp(28px, 4vw, 48px);
+}
+
+.index-list {
+  border-top: 1px solid var(--gold-hairline-strong);
+}
+
+.index-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1.1fr) minmax(0, 0.95fr) auto;
+  gap: clamp(16px, 3vw, 36px);
+  align-items: center;
+  padding-block: clamp(28px, 4vw, 46px);
+  border-bottom: 1px solid var(--gold-hairline);
+  transition: background-color 0.2s ease;
+}
+
+.index-row:hover {
+  background-color: var(--bg-ivory);
+}
+
+.index-num {
+  font-family: var(--font-brand);
+  color: var(--gold-deep);
+  letter-spacing: 0.08em;
+}
+
+.index-title {
+  margin: 0;
+  font-size: clamp(1.3rem, 2.3vw, 1.9rem);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.index-desc {
+  margin: 0;
+  color: var(--ink-secondary);
+  font-size: 0.97rem;
+}
+
+/* Product Grid & Cards */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(16px, 2vw, 24px);
+}
+
+.product-grid-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-pure);
+  border: 1px solid var(--gold-hairline);
+  transition: border-color 0.2s ease;
+}
+
+.product-card:hover {
+  border-color: var(--gold-hairline-strong);
+}
+
+.product-card-media {
+  position: relative;
+  aspect-ratio: 4 / 4.6;
+  overflow: hidden;
+  border-bottom: 1px solid var(--gold-hairline);
+  background-color: var(--bg-ivory);
+  display: block;
+}
+
+.product-card-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-badge {
+  position: absolute;
+  top: 10px;
+  inset-inline-start: 10px;
+  z-index: 2;
+  padding: 4px 10px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background-color: var(--ink-primary);
+  color: #FFFFFF;
+}
+
+.product-card-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  gap: 8px;
+}
+
+.product-card-title {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.product-card-title a {
+  text-decoration: none;
+}
+
+.product-card-title a:hover {
+  color: var(--gold-deep);
+}
+
+.product-card-price {
+  margin: 0;
+  font-weight: 700;
+  color: var(--gold-deep);
+  font-size: 0.98rem;
+}
+
+.product-card-compare {
+  color: var(--ink-muted);
+  text-decoration: line-through;
+  font-weight: 400;
+  margin-inline-start: 8px;
+  font-size: 0.88rem;
+}
+
+.product-card-actions {
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+/* Gallery / Portfolio Slots */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2.2vw, 26px);
+}
+
+.gallery-card {
+  background-color: var(--bg-pure);
+  border: 1px solid var(--gold-hairline);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.gallery-media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-bottom: 1px solid var(--gold-hairline);
+  overflow: hidden;
+}
+
+.gallery-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gallery-meta {
+  padding: 18px 20px 22px;
+}
+
+.gallery-meta h3 {
+  margin: 0 0 6px;
+  font-size: 1.06rem;
+}
+
+.gallery-meta p {
+  margin: 0;
+  font-size: 0.93rem;
+  color: var(--ink-muted);
+}
+
+.slot-status {
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border: 1px dashed var(--gold-hairline-strong);
+  background: rgba(255, 255, 255, 0.82);
+}
+
+/* Contact & FAQ */
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: clamp(36px, 5vw, 76px);
+  align-items: start;
+}
+
+.contact-channels {
+  margin: 26px 0 32px;
+  border-top: 1px solid var(--gold-hairline-strong);
+}
+
+.channel-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding-block: 16px;
+  border-bottom: 1px solid var(--gold-hairline);
+  text-decoration: none;
+}
+
+a.channel-row:hover {
+  background-color: var(--bg-ivory);
+  padding-inline: 10px;
+}
+
+.channel-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.channel-icon-box {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--gold-hairline-strong);
+  background: var(--bg-ivory);
+  color: var(--gold-deep);
+  flex-shrink: 0;
+}
+
+.channel-label {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.channel-value {
+  display: block;
+  font-weight: 600;
+}
+
+.channel-action {
+  color: var(--gold-deep);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+/* FAQ */
+.faq-list {
+  border-top: 1px solid var(--gold-hairline);
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--gold-hairline);
+}
+
+.faq-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px 0;
+  border: 0;
+  background: transparent;
+  text-align: start;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.faq-trigger[aria-expanded="true"] {
+  color: var(--gold-deep);
+}
+
+.faq-plus {
+  width: 18px;
+  height: 18px;
+  color: var(--gold-deep);
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.faq-trigger[aria-expanded="true"] .faq-plus {
+  transform: rotate(45deg);
+}
+
+.faq-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.25s var(--ease-out);
+}
+
+.faq-panel.is-open {
+  grid-template-rows: 1fr;
+}
+
+.faq-panel-inner {
+  overflow: hidden;
+}
+
+.faq-panel-inner p {
+  margin: 0 0 14px;
+  font-size: 0.94rem;
+  color: var(--ink-secondary);
+}
+
+/* Forms */
+.form-slab {
+  background-color: var(--bg-ivory);
+  border: 1px solid var(--gold-hairline-strong);
+  padding: clamp(24px, 4vw, 40px);
+}
+
+.form-field {
+  margin-bottom: 18px;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.form-control {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 14px;
+  background-color: var(--bg-pure);
+  border: 1px solid rgba(26, 25, 22, 0.22);
+  border-radius: var(--radius-xs);
+  color: var(--ink-primary);
+}
+
+textarea.form-control {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.form-control[aria-invalid="true"] {
+  border-color: var(--error-ink);
+  background-color: var(--error-bg);
+}
+
+.field-error {
+  margin: 5px 0 0;
+  font-size: 0.86rem;
+  color: var(--error-ink);
+}
+
+.field-error:empty {
+  display: none;
+}
+
+.form-status {
+  margin-top: 14px;
+  padding: 12px 14px;
+  font-size: 0.92rem;
+  display: none;
+}
+
+.form-status.is-visible {
+  display: block;
+}
+
+.form-status.is-success {
+  background: var(--success-bg);
+  border: 1px solid var(--success-border);
+  color: var(--success-ink);
+}
+
+.form-status.is-error {
+  background: var(--error-bg);
+  border: 1px solid var(--error-border);
+  color: var(--error-ink);
+}
+
+/* Product Page */
+.product-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(30px, 5vw, 68px);
+  align-items: start;
+}
+
+.product-main-media {
+  position: relative;
+  aspect-ratio: 4 / 4.5;
+  border: 1px solid var(--gold-hairline);
+  background: var(--bg-ivory);
+  overflow: hidden;
+}
+
+.product-main-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-thumbs {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.product-thumb-btn {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  padding: 0;
+  border: 1px solid var(--gold-hairline);
+  background: var(--bg-ivory);
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.product-thumb-btn.is-active {
+  border-color: var(--gold-deep);
+  border-width: 2px;
+}
+
+.product-thumb-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-price-lg {
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--gold-deep);
+  margin: 12px 0 20px;
+}
+
+.qty-stepper {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--gold-hairline-strong);
+  background: var(--bg-pure);
+}
+
+.qty-stepper button {
+  width: 42px;
+  height: 44px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  font-size: 1.15rem;
+}
+
+.qty-stepper input {
+  width: 56px;
+  height: 44px;
+  border: 0;
+  text-align: center;
+  font-weight: 600;
+  -moz-appearance: textfield;
+}
+
+.product-cta-stack {
+  display: grid;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.product-description {
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid var(--gold-hairline);
+  color: var(--ink-secondary);
+}
+
+/* Cart Page */
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-top: 1px solid var(--gold-hairline-strong);
+}
+
+.cart-table th,
+.cart-table td {
+  padding: 16px 10px;
+  border-bottom: 1px solid var(--gold-hairline);
+  text-align: start;
+  vertical-align: middle;
+}
+
+.cart-item-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.cart-item-thumb {
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border: 1px solid var(--gold-hairline);
+  flex-shrink: 0;
+}
+
+.cart-summary {
+  max-width: 440px;
+  margin-top: 28px;
+  margin-inline-start: auto;
+  padding: 24px;
+  border: 1px solid var(--gold-hairline-strong);
+  background: var(--bg-ivory);
+}
+
+.cart-subtotal-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.18rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+/* Floating WhatsApp Button */
+.wa-float {
+  position: fixed;
+  bottom: 18px;
+  inset-inline-end: 18px;
+  z-index: 850;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 18px;
+  border-radius: 999px;
+  background-color: var(--ink-primary);
+  color: #FFFFFF;
+  border: 1px solid var(--gold-mid);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  box-shadow: 0 8px 24px rgba(26, 25, 22, 0.18);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.wa-float:hover {
+  background-color: var(--gold-deep);
+  transform: translateY(-2px);
+}
+
+/* Footer */
+.site-footer {
+  background-color: var(--bg-alabaster);
+  padding-block: clamp(40px, 5vw, 56px) 28px;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) auto auto;
+  align-items: start;
+  gap: 28px clamp(24px, 4vw, 56px);
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--gold-hairline);
+}
+
+.footer-summary {
+  margin: 10px 0 0;
+  max-width: 360px;
+  font-size: 0.93rem;
+  color: var(--ink-muted);
+}
+
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  padding-top: 6px;
+}
+
+.footer-link {
+  text-decoration: none;
+  color: var(--ink-secondary);
+  font-size: 0.93rem;
+}
+
+.footer-link:hover {
+  color: var(--gold-deep);
+}
+
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.93rem;
+}
+
+.footer-contact a {
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.footer-bottom {
+  padding-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px 24px;
+  font-size: 0.87rem;
+  color: var(--ink-muted);
+}
+
+.footer-bottom p {
+  margin: 0;
+}
+
+/* RTE Content (Pages / Policies) */
+.rte {
+  max-width: 72ch;
+  color: var(--ink-secondary);
+}
+
+.rte h2, .rte h3 {
+  color: var(--ink-primary);
+  margin-top: 1.8em;
+}
+
+.rte a {
+  color: var(--gold-deep);
+}
+
+/* Responsive */
+@media (max-width: 1080px) {
+  .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .index-row {
+    grid-template-columns: 52px minmax(0, 1fr) auto;
+  }
+  .index-desc {
+    grid-column: 2 / -1;
+  }
+}
+
+@media (max-width: 960px) {
+  .hero-split,
+  .about-grid,
+  .contact-grid,
+  .product-layout {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+  }
+  .hero-media-pane {
+    border-inline-start: 0;
+    border-top: 1px solid var(--gold-hairline);
+  }
+  .hero-photo-wrap {
+    min-height: 340px;
+    aspect-ratio: 4 / 3.4;
+  }
+  .product-grid,
+  .product-grid-3,
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .footer-top {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 860px) {
+  :root {
+    --header-h: 68px;
+  }
+  .menu-toggle {
+    display: inline-flex;
+  }
+  .site-nav {
+    position: fixed;
+    top: var(--header-h);
+    inset-inline: 0;
+    z-index: 950;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 12px 20px 22px;
+    background: var(--bg-pure);
+    border-bottom: 1px solid var(--gold-hairline-strong);
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(-8px);
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+  }
+  .site-nav.is-open {
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+  .nav-link {
+    padding-block: 13px;
+    border-bottom: 1px solid var(--gold-hairline);
+    font-size: 1rem;
+  }
+  .nav-backdrop {
+    display: block;
+    position: fixed;
+    inset: var(--header-h) 0 0 0;
+    z-index: 890;
+    background: rgba(26, 25, 22, 0.34);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+  .nav-backdrop.is-open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .facts-list,
+  .product-grid,
+  .product-grid-3,
+  .gallery-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .fact-row {
+    padding: 14px 0;
+  }
+  .fact-row + .fact-row {
+    border-inline-start: 0;
+    border-top: 1px solid var(--gold-hairline);
+    padding-inline-start: 0;
+  }
+  .index-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .logo-sub {
+    display: none;
+  }
+  .wa-float-text {
+    display: none;
+  }
+  .wa-float {
+    width: 52px;
+    height: 52px;
+    padding: 0;
+    justify-content: center;
+  }
+  .cart-table thead {
+    display: none;
+  }
+  .cart-table tr {
+    display: block;
+    padding-block: 12px;
+    border-bottom: 1px solid var(--gold-hairline);
+  }
+  .cart-table td {
+    display: flex;
+    justify-content: space-between;
+    border: 0;
+    padding: 6px 0;
+  }
+  .cart-summary {
+    margin-inline-start: 0;
+    max-width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .tab-btn {
+      border: 1px solid var(--gold-hairline-strong);
+      background: var(--bg-pure);
+      color: var(--ink-secondary);
+      padding: 9px 18px;
+      border-radius: 2px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+    }
+    .tab-btn[aria-pressed="true"] {
+      background: var(--ink-primary);
+      color: #FFFFFF;
+      border-color: var(--ink-primary);
+    }
+    .preview-banner {
+      background: #F2ECE0;
+      color: #5E4514;
+      font-size: 0.85rem;
+      text-align: center;
+      padding: 8px 16px;
+      border-bottom: 1px solid var(--gold-hairline-strong);
+      font-weight: 600;
+    }
+    /* Modal & Drawer */
+    .modal-backdrop, .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 1100;
+      background: rgba(26, 25, 22, 0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-backdrop[hidden], .drawer-backdrop[hidden] {
+      display: none;
+    }
+    .modal-card {
+      background: #FFFFFF;
+      border: 1px solid var(--gold-hairline-strong);
+      max-width: 900px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .modal-img {
+      width: 100%;
+      height: 100%;
+      min-height: 320px;
+      object-fit: cover;
+      background: var(--bg-ivory);
+    }
+    .modal-body {
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .modal-close {
+      align-self: flex-end;
+      border: 1px solid var(--gold-hairline-strong);
+      background: var(--bg-pure);
+      width: 36px;
+      height: 36px;
+      cursor: pointer;
+      font-size: 1.2rem;
+    }
+    .drawer-backdrop {
+      justify-content: flex-end;
+      padding: 0;
+    }
+    .drawer-panel {
+      width: min(420px, 100%);
+      height: 100%;
+      background: #FFFFFF;
+      border-inline-start: 1px solid var(--gold-hairline-strong);
+      display: flex;
+      flex-direction: column;
+      padding: 24px;
+    }
+    .drawer-items {
+      flex: 1 1 auto;
+      overflow-y: auto;
+      margin-block: 16px;
+      display: grid;
+      gap: 14px;
+      align-content: start;
+    }
+    .drawer-item {
+      display: grid;
+      grid-template-columns: 64px 1fr auto;
+      gap: 12px;
+      align-items: center;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--gold-hairline);
+    }
+    .drawer-item img {
+      width: 64px;
+      height: 64px;
+      object-fit: cover;
+      border: 1px solid var(--gold-hairline);
+    }
+    @media (max-width: 720px) {
+      .modal-card {
+        grid-template-columns: 1fr;
+      }
+      .modal-img {
+        max-height: 280px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-banner">معاينة تفاعلية جاهزة لمتجر Edress على Shopify (20 منتج تجريبي بأسعار وصور قابلة للتعديل من لوحة شوبفاي)</div>
+  <div class="page-sheet">
+    <div class="announcement-bar">متجر Edress — منتجات رخام هاند ميد وقطع أثاث صغيرة · توصيل داخل مصر</div>
+
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="site-logo">
+          <span class="logo-mark" style="display:inline-flex;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Edress monogram">
+  <!-- Outer chamfered marble frame -->
+  <path d="M12 6H52L58 12V52L52 58H12L6 52V12L12 6Z" fill="#FAF8F4" stroke="#8A6A28" stroke-width="1.6"/>
+  <!-- Inner fine brass hairline -->
+  <path d="M14.5 10.5H49.5L53.5 14.5V49.5L49.5 53.5H14.5L10.5 49.5V14.5L14.5 10.5Z" stroke="#C6A764" stroke-width="0.7" stroke-opacity="0.75"/>
+  <!-- Diagonal stone bevel accent -->
+  <path d="M10.5 49.5L20 40M44 24L53.5 14.5" stroke="#C6A764" stroke-width="0.85" stroke-opacity="0.55"/>
+  <!-- Sculpted architectural E (slab geometry) -->
+  <path d="M21 19H43V22.8H25.2V41.2H43V45H21V19Z" fill="#1A1916"/>
+  <path d="M25.2 30.1H38.5V33.9H25.2V30.1Z" fill="#8A6A28"/>
+  <!-- Subtle top & bottom serif cuts -->
+  <rect x="41.4" y="21.5" width="1.6" height="3.2" fill="#1A1916"/>
+  <rect x="41.4" y="39.3" width="1.6" height="3.2" fill="#1A1916"/>
+</svg></span>
+          <span class="logo-lockup-text">
+            <span class="brand-wordmark">Edress</span>
+            <span class="logo-sub">رخام هاند ميد</span>
+          </span>
+        </a>
+        <nav class="site-nav" id="site-nav" aria-label="التنقل الرئيسي">
+          <a href="#home" class="nav-link">الرئيسية</a>
+          <a href="#catalog" class="nav-link">كل المنتجات (20)</a>
+          <a href="#categories" class="nav-link">الأقسام</a>
+          <a href="#contact" class="nav-link">تواصل معنا</a>
+        </nav>
+        <div class="header-actions">
+          <button type="button" class="icon-btn" id="cart-open-btn" aria-label="سلة المشتريات">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M6 7h12l1 13H5L6 7z"/>
+              <path d="M9 7V5a3 3 0 0 1 6 0v2"/>
+            </svg>
+            <span class="cart-badge" id="cart-badge" hidden>0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section id="home" class="hero">
+        <div class="hero-split">
+          <div class="hero-copy-pane">
+            <div class="hero-eyebrow"><span class="brand-wordmark">Edress</span><span>متجر إلكتروني في مصر</span></div>
+            <div class="hero-main">
+              <h1 class="hero-title">تفاصيل من الرخام تُصاغ يدويًا لتناسب مساحتك</h1>
+              <p class="hero-description">تشكيلة كاملة جاهزة من 10 منتجات رخام هاند ميد و10 قطع أثاث صغيرة (ترابيزات وكراسي) بتصميم عصري أبيض وذهبي متوافق مع الموبايل وإعلانات ميتا.</p>
+              <div class="hero-actions">
+                <a href="#catalog" class="btn btn-primary">تصفح الـ 20 منتج</a>
+                <a href="tel:+201017749705" class="btn btn-outline"><span class="ltr-token">01017749705</span></a>
+              </div>
+            </div>
+            <div class="hero-foot-strip">
+              <span>نطاق الخدمة: مصر</span>
+              <span>جاهز للاستيراد على Shopify</span>
+            </div>
+          </div>
+          <figure class="hero-media-pane">
+            <div class="hero-photo-wrap">
+              <img src="https://images.pexels.com/photos/4203100/pexels-photo-4203100.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="قاعدة رخام وفازة حلقية">
+            </div>
+            <figcaption class="hero-caption-bar">
+              <span>تشكيلة رخام أبيض وأثاث صغير بطابع عصري هادئ.</span>
+              <span class="brand-wordmark" style="font-size:0.82rem;color:var(--gold-deep);">Edress</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="catalog" class="section section-alabaster">
+        <div class="container">
+          <div class="brass-rule"></div>
+          <h2 class="section-heading">كتالوج Edress الكامل</h2>
+          <p class="section-lead" style="margin-bottom:26px;">10 منتجات هاند ميد من الرخام + 10 قطع أثاث (ترابيزات وكراسي) — اضغط على أي منتج لعرض التفاصيل أو أضف للسلة أو اطلب عبر واتساب.</p>
+
+          <div class="filter-bar">
+            <div class="filter-tabs" role="group" aria-label="تصفية المنتجات">
+              <button type="button" class="tab-btn" data-filter="all" aria-pressed="true">الكل (20)</button>
+              <button type="button" class="tab-btn" data-filter="marble" aria-pressed="false">رخام هاند ميد (10)</button>
+              <button type="button" class="tab-btn" data-filter="furniture" aria-pressed="false">أثاث وترابيزات وكراسي (10)</button>
+            </div>
+            <input type="search" id="catalog-search" class="form-control" style="max-width:280px;min-height:42px;" placeholder="ابحث عن منتج...">
+          </div>
+
+          <div class="product-grid" id="product-grid"></div>
+        </div>
+      </section>
+
+      <section id="categories" class="section">
+        <div class="container">
+          <div class="brass-rule"></div>
+          <h2 class="section-heading">الأقسام الرئيسية</h2>
+          <div class="index-list">
+            <article class="index-row">
+              <span class="index-num">01</span>
+              <h3 class="index-title">منتجات هاند ميد من الرخام</h3>
+              <p class="index-desc">صواني، فازات، كوسترات، وشمعدانات يدوية من الرخام — 10 منتجات تجريبية جاهزة في ملف CSV.</p>
+              <button type="button" class="text-action" data-jump-filter="marble">عرض القسم</button>
+            </article>
+            <article class="index-row">
+              <span class="index-num">02</span>
+              <h3 class="index-title">قطع أثاث صغيرة من الرخام</h3>
+              <p class="index-desc">ترابيزات قهوة وجانبية وكومود وكراسي عصرية — 10 منتجات تجريبية جاهزة في ملف CSV.</p>
+              <button type="button" class="text-action" data-jump-filter="furniture">عرض القسم</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section section-champagne">
+        <div class="container" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;">
+          <div>
+            <div class="brass-rule"></div>
+            <h2 class="section-heading">جاهز للطلب أو الاستفسار؟</h2>
+            <p class="section-lead">تواصل مع Edress مباشرة عبر الهاتف أو واتساب على الرقم <span class="ltr-token">01017749705</span>.</p>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;">
+            <a href="https://wa.me/201017749705?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20Edress%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1." target="_blank" rel="noopener noreferrer" class="btn btn-gold">تواصل عبر واتساب</a>
+            <a href="tel:+201017749705" class="btn btn-outline"><span class="ltr-token">01017749705</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-bottom">
+          <p>© 2026 <span class="brand-wordmark">Edress</span>. جميع الحقوق محفوظة.</p>
+          <p>مصر · <span class="ltr-token">01017749705</span></p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Product Modal -->
+  <div class="modal-backdrop" id="product-modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <img id="modal-img" class="modal-img" alt="">
+      <div class="modal-body">
+        <button type="button" class="modal-close" id="modal-close" aria-label="إغلاق">×</button>
+        <div id="modal-type" style="color:var(--gold-deep);font-size:0.86rem;font-weight:600;"></div>
+        <h3 id="modal-title" style="margin:0;font-size:1.45rem;"></h3>
+        <div id="modal-price" style="font-size:1.3rem;font-weight:700;color:var(--gold-deep);"></div>
+        <div id="modal-desc" class="rte" style="font-size:0.93rem;"></div>
+        <div style="margin-top:auto;display:grid;gap:10px;padding-top:12px;">
+          <button type="button" class="btn btn-primary btn-full" id="modal-add-btn">أضف للسلة</button>
+          <a id="modal-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full">اطلب القطعة عبر واتساب</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart Drawer -->
+  <div class="drawer-backdrop" id="cart-drawer" hidden>
+    <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="سلة المشتريات">
+      <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--gold-hairline);padding-bottom:12px;">
+        <h3 style="margin:0;">سلة المشتريات</h3>
+        <button type="button" class="modal-close" id="cart-close-btn" aria-label="إغلاق">×</button>
+      </div>
+      <div class="drawer-items" id="cart-items"></div>
+      <div style="border-top:1px solid var(--gold-hairline-strong);padding-top:14px;">
+        <div class="cart-subtotal-row">
+          <span>الإجمالي</span>
+          <span id="cart-subtotal">0 ج.م</span>
+        </div>
+        <a id="cart-wa-checkout" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-full">إرسال الطلب عبر واتساب</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const PRODUCTS = [{"handle": "marble-oval-candle-tray", "title": "صينية رخام بيضاوية هاند ميد", "body": "<p>صينية بيضاوية أنيقة منحوتة يدويًا من الرخام الأبيض بعروق ذهبية ناعمة، مثالية لتنسيق الشموع والعطور والإكسسوارات على طاولات التقديم والتسريحة.</p><ul><li><strong>الفئة:</strong> منتجات هاند ميد من الرخام</li><li><strong>المواصفات:</strong> أبعاد تقريبية: 26 × 13 سم</li><li><strong>العناية:</strong> يُمسح بقطعة قماش ناعمة مبللة قليلًا ويُتجنب استخدام المنظفات الحمضية.</li></ul><p><em>ملحوظة: بيانات وسعر وصورة هذا المنتج نموذج تجريبي جاهز — عدّل السعر والمقاسات والصور الحقيقية من لوحة شوبفاي قبل الإطلاق الرسمي.</em></p>", "type": "منتجات هاند ميد من الرخام", "sku": "EDR-MRB-01", "price": 650, "compare": 800, "image": "https://images.pexels.com/photos/18982105/pexels-photo-18982105.jpeg?auto=compress&cs=tinysrgb&w=1200", "category": "marble"}, {"handle": "marble-plinth-ring-vase-set", "title": "طقم قاعدة رخام مع فازة حلقية", "body": "<p>قطعة ديكور عصرية تجمع بين قاعدة رخام أبيض متينة وفازة حلقية مينيمال بلون أوف وايت، تضيف حضورًا هادئًا لأرفف المكتبة أو مداخل المنزل.</p><ul><li><strong>الفئة:</strong> منتجات هاند ميد من الرخام</li><li><strong>المواصفات:</strong> أبعاد تقريبية للقاعدة: 20 × 20 × 22 سم</li><li><strong>العناية:</strong> يُنصح بالتنظيف الجاف أو بقطعة قماش ناعمة للحفاظ على لمعان الحجر.</li></ul><p><em>ملحوظة: بيانات وسعر وصورة هذا المنتج نموذج تجريبي جاهز — عدّل السعر والمقاسات والصور الحقيقية من لوحة شوبفاي قبل الإطلاق الرسمي.</em></p>", "type": "منتجات هاند ميد من الرخام", "sku": "EDR-MRB-02", "price": 1450, "compare": 1650, "image": "https://images.pexels.com/photos/4203100/pexels-photo-4203100.jpeg?auto=compress&cs=tinysrgb&w=1200", "category": "marble"}, {"handle": "marble-cylinder-vase-tall", "title": "فازة أسطوانية من الرخام الطبيعي", "body": "<p>فازة طولية مشكلة يدويًا من الرخام الطبيعي المعرّق بدرجات دافئة، تبرز جمال الأغصان المجففة والزهور الطبيعية بلمسة فنية راقية.</p><ul><li><strong>الفئة:</strong> منتجات هاند ميد من الرخام</li><li><strong>المواصفات:</strong> الارتفاع التقريبي: 24 سم — القطر: 9 سم</li><li><strong>العناية:</strong> تُغسل من الداخل برفق وتُجفف جيدًا بعد الاستخدام.</li></ul><p><em>ملحوظة: بيانات وسعر وصورة هذا المنتج نموذج تجريبي جاهز — عدّل السعر والمقاسات والصور الحقيقية من لوحة شوبفاي قبل الإطلاق الرسمي.</em></p>", "type": "منتجات هاند ميد من الرخام", "sku": "EDR-MRB-03", "price": 890, "compare": null, "image": "https://images.pexels.com/photos/6825580/pexels-photo-6825580.jpeg?auto=compress&cs=tinysrgb&w=1200", "category": "marble"}, {"handle": "marble-bud-vase-minimal", "title": "فازة رخام طبيعي رفيعة للتنسيق", "body": "<p>فازة رخام يدوية بسيطة بعروق طبيعية فريدة في كل قطعة، مناسبة لطاولات السفرة والمكاتب والزوايا العصرية.</p><ul><li><strong>الفئة:</strong> منتجات هاند ميد من الرخام</li><li><strong>المواصفات:</strong> الارتفاع التقريبي: 20 سم</li><li><strong>العناية:</strong> تُحفظ بعيدًا عن الصدمات القوية وتُمسح بقطعة قطنية.</li></ul><p><em>ملحوظة: بيانات وسعر وصورة هذا المنتج نموذج تجريبي جاهز — عدّل السعر والمقاسات والصور الحقيقية من لوحة شوبفاي قبل الإطلاق الرسمي.</em></p>", "type": "منتجات هاند ميد من الرخام", "sku": "EDR-MRB-04", "price": 780, "compare": 920, "image": "https://images.pexels.com/photos/6825573/pexels-photo-6825573.jpeg?auto=compress&cs=tinysrgb&w=1200", "category": "marble"}, {"handle": "marble-ceramic-decor-duo", "title": "ثنائي ديكور رخام ومجسم حلقي", "body": "<p>مجموعة تنسيق متناغمة مكونة من فازة رخام طبيعي مع مجسم حلقي هادئ، جاهزة لتزيين الكونسول أو طاولة القهوة مباشرة.</p><ul><li><strong>الفئة:</strong> منتجات هاند ميد من الرخام</li><li><strong>المواصفات:</strong> ارتفاع القطع التقريبي: 18–22 سم</li><li><strong>العناية:</strong> تُنظف بفرشاة ناعمة أو قماش جاف.</li></ul><p><em>ملحوظة: بيانات وسعر وصورة هذا المنتج نموذج تجريبي جاهز — عدّل السعر والمقاسات والصور الحقيقية من لوحة شوبفاي قبل الإطلاق الرسمي.</em></p>", "type": "منتجات هاند ميد من الرخام", "sku": "EDR-MRB-05", "price": 1150, "compare": null, "image": "https://images.pexels.com/photos/6825577/pexels-photo-6825577.jpeg?auto=compress&cs=tinysrgb&w=1200", "category": "marble"}, {"handle": "marble-candle-serving-tray", "title": "صينية شموع مستطيلة من الرخام", "body": "<p>صينية رخامية بحواف مرتفعة قليلاً لتنسيق الشموع الفواحة أو تقديم القهوة والضيافة اليومية بأناقة بسيطة.</p><ul><li><strong>الفئة:</strong> منتجات هاند ميد من الرخام</li><li><strong>المواصفات:</strong> أبعاد تقريبية: 30 × 16 سم</li><li><strong>العناية:</strong> مناسبة للاستخدام الداخلي وتُمسح بعد الاستخدام.</li></ul><p><em>ملحوظة: بيانات وسعر وصورة هذا المنتج نموذج تجريبي جاهز — عدّل السعر والمقاسات والصور الحقيقية من لوحة شوبفاي قبل الإطلاق الرسمي.</em></p>", "type": "منتجات هاند ميد من الرخام", "sku": "EDR-MRB-06", "price": 720, "compare": 850, "image": "https://images.pexels.com/photos/6311975/pexels-photo-6311975.jpeg?auto=compress&cs=tinysrgb&w=1200", "category": "marble"}, {"handle": "marble-minimal-candle-base", "title": "قاعدة شموع مينيمال من الرخام الأبيض", "body": "<p>قاعدة رخامية بيضاء ملساء تحمي أسطح الطاولات من حرارة الشموع وتضيف لمسة هادئة لغرف النوم والمعيشة.</p><ul><li><strong>الفئة:</strong> منتجات هاند ميد من الرخام</li><li><strong>المواصفات:</strong> أبعاد تقريبية: 12 × 12 سم</li><li><strong>العناية:</strong> تُمسح برفق لإزالة أي بقايا شمع بعد أن تبرد.</li></ul><p><em>ملحوظة: بيانات وسعر وصورة هذا المنتج نموذج تجريبي جاهز — عدّل السعر والمقاسات والصور الحقيقية من لوحة شوبفاي قبل الإطلاق الرسمي.</em></p>", "type": "منتجات هاند ميد من الرخام", "sku": "EDR-MRB-07", "price": 380, "compare": null, "image": "https://images.pexels.com/photos/7815528/pexels-photo-7815528.jpeg?auto=compress&cs=tinysrgb&w=1200", "category": "marble"}, {"handle": "marble-round-jewelry-coaster", "title": "طبق كوستر دائري من الرخام للإكسسوارات", "body": "<p>طبق رخامي دائري بعروق طبيعية مميزة، عملي لحفظ الخواتم والساعات والمفاتيح أو ككوستر فاخر للأكواب.</p><ul><li><strong>الفئة:</strong> منتجات هاند ميد من الرخام</li><li><strong>المواصفات:</strong> القطر التقريبي: 14 سم</li><li><strong>العناية:</strong> يُفضل مسحه بقطعة ناعمة وعدم نقعه في الماء.</li></ul><p><em>ملحوظة: بيانات وسعر وصورة هذا المنتج نموذج تجريبي جاهز — عدّل السعر والمقاسات والصور الحقيقية من لوحة شوبفاي قبل الإطلاق الرسمي.</em></p>", "type": "منتجات هاند ميد من الرخام", "sku": "EDR-MRB-08", "price": 340, "compare": 420, "image": "https://images.pexels.com/photos/19867018/pexels-photo-19867018.jpeg?auto=compress&cs=tinysrgb&w=1200", "category": "marble"}, {"handle": "marble-vanity-organizer-tray", "title": "صينية عطور وتنظيم تسريحة رخام", "body": "<p>صينية رخام بتصميم كرارا أبيض رمادي تساعد على ترتيب العطور والمجوهرات ومستحضرات التجميل بشكل أنيق ومنظم.</p><ul><li><strong>الفئة:</strong> منتجات هاند ميد من الرخام</li><li><strong>المواصفات:</strong> أبعاد تقريبية: 28 × 18 سم</li><li><strong>العناية:</strong> تُمسح بقطعة قماش رطبة ثم تُجفف فورًا.</li></ul><p><em>ملحوظة: بيانات وسعر وصورة هذا المنتج نموذج تجريبي جاهز — عدّل السعر والمقاسات والصور الحقيقية من لوحة شوبفاي قبل الإطلاق الرسمي.</em></p>", "type": "منتجات هاند ميد من الرخام", "sku": "EDR-MRB-09", "price": 690, "compare": null, "image": "https://images.pexels.com/photos/4108286/pexels-photo-4108286.jpeg?auto=compress&cs=tinysrgb&w=1200", "category": "marble"}, {"handle": "marble-bathroom-dispenser-set", "title": "طقم إكسسوارات حمام رخام هاند ميد", "body": "<p>طقم حمام متكامل من الحجر والرخام الطبيعي يضفي مظهرًا فندقيًا راقيًا على حوض الضيوف أو الحمام الرئيسي.</p><ul><li><strong>الفئة:</strong> منتجات هاند ميد من الرخام</li><li><strong>المواصفات:</strong> طقم من عدة قطع متناسقة (قابل للتخصيص)</li><li><strong>العناية:</strong> يُمسح بصابون لطيف وماء فاتر دون مواد كاشطة.</li></ul><p><em>ملحوظة: بيانات وسعر وصورة هذا المنتج نموذج تجريبي جاهز — عدّل السعر والمقاسات والصور الحقيقية من لوحة شوبفاي قبل الإطلاق الرسمي.</em></p>", "type": "منتجات هاند ميد من الرخام", "sku": "EDR-MRB-10", "price": 1250, "compare": 1480, "image": "https://images.pexels.com/photos/15852131/pexels-photo-15852131.jpeg?auto=compress&cs=tinysrgb&w=1200", "category": "marble"}, {"handle": "gold-leg-marble-coffee-table", "title": "ترابيزة قهوة رخام دائرية بأرجل ذهبية", "body": "<p>ترابيزة قهوة دائرية بسطح رخام معرّق وأرجل معدنية بلون ذهبي مطفي تضيف إشراقة عصرية دافئة لغرفة المعيشة.</p><ul><li><strong>الفئة:</strong> قطع أثاث صغيرة من الرخام</li><li><strong>المواصفات:</strong> القطر التقريبي: 80 سم — الارتفاع: 45 سم</li><li><strong>العناية:</strong> تُنظف الأرجل المعدنية بقماش جاف والرخام بقماش رطب لطيف.</li></ul><p><em>ملحوظة: بيانات وسعر وصورة هذا المنتج نموذج تجريبي جاهز — عدّل السعر والمقاسات والصور الحقيقية من لوحة شوبفاي قبل الإطلاق الرسمي.</em></p>", "type": "قطع أثاث صغيرة من الرخام", "sku": "EDR-FRN-01", "price": 4200, "compare": 4800, "image": "https://images.pexels.com/photos/6283836/pexels-photo-6283836.jpeg?auto=compress&cs=tinysrgb&w=1200", "category": "furniture"}, {"handle": "nesting-marble-coffee-tables", "title": "طقم ترابيزات قهوة متداخلة رخام", "body": "<p>طقم مكون من ترابيزتين دائريتين بارتفاعين مختلفين من الرخام وإطار ذهبي رشيق لمرونة عالية في الاستقبال والضيافة.</p><ul><li><strong>الفئة:</strong> قطع أثاث صغيرة من الرخام</li><li><strong>المواصفات:</strong> أبعاد تقريبية: قطر 75 و55 سم</li><li><strong>العناية:</strong> يمكن استخدامهما معًا أو فصل كل طاولة في زاوية مستقلة.</li></ul><p><em>ملحوظة: بيانات وسعر وصورة هذا المنتج نموذج تجريبي جاهز — عدّل السعر والمقاسات والصور الحقيقية من لوحة شوبفاي قبل الإطلاق الرسمي.</em></p>", "type": "قطع أثاث صغيرة من الرخام", "sku": "EDR-FRN-02", "price": 5400, "compare": 6100, "image": "https://images.pexels.com/photos/6283837/pexels-photo-6283837.jpeg?auto=compress&cs=tinysrgb&w=1200", "category": "furniture"}, {"handle": "dark-marble-side-table", "title": "ترابيزة جانبية دائرية رخام داكن", "body": "<p>ترابيزة جانبية مدمجة بسطح رخام داكن معرّق وقاعدة معدنية متقاطعة ثابتة، مثالية بجانب الكنب أو الكراسي الفردية.</p><ul><li><strong>الفئة:</strong> قطع أثاث صغيرة من الرخام</li><li><strong>المواصفات:</strong> القطر التقريبي: 45 سم — الارتفاع: 52 سم</li><li><strong>العناية:</strong> عملية وسهلة التنظيف اليومي وخفيفة النقل بين الغرف.</li></ul><p><em>ملحوظة: بيانات وسعر وصورة هذا المنتج نموذج تجريبي جاهز — عدّل السعر والمقاسات والصور الحقيقية من لوحة شوبفاي قبل الإطلاق الرسمي.</em></p>", "type": "قطع أثاث صغيرة من الرخام", "sku": "EDR-FRN-03", "price": 2650, "compare": null, "image": "https://images.pexels.com/photos/6758282/pexels-photo-6758282.jpeg?auto=compress&cs=tinysrgb&w=1200", "category": "furniture"}, {"handle": "square-nero-marble-table", "title": "ترابيزة وسط مربعة رخام نيرو", "body": "<p>ترابيزة قهوة مربعة بخطوط معمارية حادة وسطح رخام أسود بعروق بيضاء طبيعية، تناسب الديكورات المودرن والمينيمال.</p><ul><li><strong>الفئة:</strong> قطع أثاث صغيرة من الرخام</li><li><strong>المواصفات:</strong> أبعاد تقريبية: 85 × 85 × 38 سم</li><li><strong>العناية:</strong> تُستخدم قواعد للأكواب الساخنة والباردة للحفاظ على السطح.</li></ul><p><em>ملحوظة: بيانات وسعر وصورة هذا المنتج نموذج تجريبي جاهز — عدّل السعر والمقاسات والصور الحقيقية من لوحة شوبفاي قبل الإطلاق الرسمي.</em></p>", "type": "قطع أثاث صغيرة من الرخام", "sku": "EDR-FRN-04", "price": 4800, "compare": 5300, "image": "https://images.pexels.com/photos/7607331/pexels-photo-7607331.jpeg?auto=compress&cs=tinysrgb&w=1200", "category": "furniture"}, {"handle": "hourglass-side-tables-pair", "title": "طقم طاولات جانبية مخروطية مزدوج", "body": "<p>طاولتان جانبيتان بتصميم نحتي متوازن بلون أوف وايت هادئ، تضيفان طابعًا فنيًا مميزًا أمام الصوفا أو في زوايا الاستقبال.</p><ul><li><strong>الفئة:</strong> قطع أثاث صغيرة من الرخام</li><li><strong>المواصفات:</strong> القطر التقريبي: 38 سم — الارتفاع: 50 سم</li><li><strong>العناية:</strong> يُمسح السطح بقطعة قطنية ناعمة ومواد تنظيف متعادلة.</li></ul><p><em>ملحوظة: بيانات وسعر وصورة هذا المنتج نموذج تجريبي جاهز — عدّل السعر والمقاسات والصور الحقيقية من لوحة شوبفاي قبل الإطلاق الرسمي.</em></p>", "type": "قطع أثاث صغيرة من الرخام", "sku": "EDR-FRN-05", "price": 3900, "compare": null, "image": "https://images.pexels.com/photos/35744767/pexels-photo-35744767.jpeg?auto=compress&cs=tinysrgb&w=1200", "category": "furniture"}, {"handle": "gold-vein-marble-nightstand", "title": "طاولة سرير بسطح رخام معرّق بالذهبي", "body": "<p>كومود جانبي أنيق بسطح رخام أبيض متموج بعروق ذهبية دافئة، يضفي لمسة فندقية فاخرة على غرفة النوم.</p><ul><li><strong>الفئة:</strong> قطع أثاث صغيرة من الرخام</li><li><strong>المواصفات:</strong> أبعاد تقريبية: 50 × 40 × 52 سم</li><li><strong>العناية:</strong> مناسب لحمل الأباجورة والكتب والإكسسوارات اليومية.</li></ul><p><em>ملحوظة: بيانات وسعر وصورة هذا المنتج نموذج تجريبي جاهز — عدّل السعر والمقاسات والصور الحقيقية من لوحة شوبفاي قبل الإطلاق الرسمي.</em></p>", "type": "قطع أثاث صغيرة من الرخام", "sku": "EDR-FRN-06", "price": 3200, "compare": 3650, "image": "https://images.pexels.com/photos/40080979/pexels-photo-40080979.jpeg?auto=compress&cs=tinysrgb&w=1200", "category": "furniture"}, {"handle": "solid-white-marble-coffee-table", "title": "ترابيزة قهوة كاملة من الرخام الأبيض", "body": "<p>قطعة محورية فخمة مصممة بالكامل من الرخام الأبيض الطبيعي بقواعد عريضة ثابتة تمنح غرفة المعيشة حضورًا معماريًا هادئًا.</p><ul><li><strong>الفئة:</strong> قطع أثاث صغيرة من الرخام</li><li><strong>المواصفات:</strong> القطر التقريبي: 90 سم — الارتفاع: 38 سم</li><li><strong>العناية:</strong> تُشحن بتغليف حماية مخصص — يُرجى التواصل قبل الطلب لتأكيد التوصيل.</li></ul><p><em>ملحوظة: بيانات وسعر وصورة هذا المنتج نموذج تجريبي جاهز — عدّل السعر والمقاسات والصور الحقيقية من لوحة شوبفاي قبل الإطلاق الرسمي.</em></p>", "type": "قطع أثاث صغيرة من الرخام", "sku": "EDR-FRN-07", "price": 6500, "compare": 7200, "image": "https://images.pexels.com/photos/33325597/pexels-photo-33325597.jpeg?auto=compress&cs=tinysrgb&w=1200", "category": "furniture"}, {"handle": "white-marble-center-table", "title": "ترابيزة ضيافة دائرية رخام أبيض", "body": "<p>طاولة وسط دائرية بسطح رخام أبيض لامع بعروق رمادية ناعمة، تتناغم مع الإكسسوارات الذهبية والكنب العصري.</p><ul><li><strong>الفئة:</strong> قطع أثاث صغيرة من الرخام</li><li><strong>المواصفات:</strong> القطر التقريبي: 82 سم — الارتفاع: 43 سم</li><li><strong>العناية:</strong> سهلة التنسيق مع الصواني النحاسية والشموع العطرية.</li></ul><p><em>ملحوظة: بيانات وسعر وصورة هذا المنتج نموذج تجريبي جاهز — عدّل السعر والمقاسات والصور الحقيقية من لوحة شوبفاي قبل الإطلاق الرسمي.</em></p>", "type": "قطع أثاث صغيرة من الرخام", "sku": "EDR-FRN-08", "price": 4450, "compare": null, "image": "https://images.pexels.com/photos/4846444/pexels-photo-4846444.jpeg?auto=compress&cs=tinysrgb&w=1200", "category": "furniture"}, {"handle": "minimal-beige-lounge-chair", "title": "كرسي صالة بيج عصري بقواعد نحيفة", "body": "<p>كرسي استرخاء أنيق بتنجيد قماش بيج دافئ وهيكل معدني أسود نحيف، ينسجم بسلاسة مع طاولات الرخام الأبيض والذهبي.</p><ul><li><strong>الفئة:</strong> قطع أثاث صغيرة من الرخام</li><li><strong>المواصفات:</strong> أبعاد تقريبية: 72 × 74 × 76 سم</li><li><strong>العناية:</strong> تُنظف البقع البسيطة برغوة تنظيف قماش خفيفة.</li></ul><p><em>ملحوظة: بيانات وسعر وصورة هذا المنتج نموذج تجريبي جاهز — عدّل السعر والمقاسات والصور الحقيقية من لوحة شوبفاي قبل الإطلاق الرسمي.</em></p>", "type": "قطع أثاث صغيرة من الرخام", "sku": "EDR-FRN-09", "price": 4900, "compare": 5500, "image": "https://images.pexels.com/photos/25857376/pexels-photo-25857376.jpeg?auto=compress&cs=tinysrgb&w=1200", "category": "furniture"}, {"handle": "modern-wood-dining-chair", "title": "كرسي سفرة خشب مبطّن بيج أنيق", "body": "<p>كرسي سفرة أو مكتب مريح بقواعد خشب طبيعي دافئ وتنجيد قماش فاتح مريح، يكمل طاولات الطعام والعمل العصرية.</p><ul><li><strong>الفئة:</strong> قطع أثاث صغيرة من الرخام</li><li><strong>المواصفات:</strong> أبعاد تقريبية: 52 × 54 × 80 سم</li><li><strong>العناية:</strong> مريح للجلوس اليومي ويسهل تنسيقه مع الرخام والألوان الحيادية.</li></ul><p><em>ملحوظة: بيانات وسعر وصورة هذا المنتج نموذج تجريبي جاهز — عدّل السعر والمقاسات والصور الحقيقية من لوحة شوبفاي قبل الإطلاق الرسمي.</em></p>", "type": "قطع أثاث صغيرة من الرخام", "sku": "EDR-FRN-10", "price": 2850, "compare": null, "image": "https://images.pexels.com/photos/36718705/pexels-photo-36718705.jpeg?auto=compress&cs=tinysrgb&w=1200", "category": "furniture"}];
+    const WA_NUM = "201017749705";
+    let activeFilter = "all";
+    let searchQuery = "";
+    let cart = [];
+    let currentModalProduct = null;
+
+    const fmt = (n) => n.toLocaleString("en-US") + " ج.م";
+    const grid = document.getElementById("product-grid");
+
+    function renderGrid() {
+      const list = PRODUCTS.filter(p => {
+        const matchCat = activeFilter === "all" || p.category === activeFilter;
+        const matchQ = !searchQuery || p.title.includes(searchQuery) || p.body.includes(searchQuery);
+        return matchCat && matchQ;
+      });
+      grid.innerHTML = list.map(p => `
+        <article class="product-card">
+          <div class="product-card-media" style="cursor:pointer;" onclick="openModal('${p.handle}')">
+            <img src="${p.image}" alt="${p.title}" loading="lazy">
+          </div>
+          <div class="product-card-body">
+            <span style="font-size:0.78rem;color:var(--ink-muted);">${p.category === 'marble' ? 'رخام هاند ميد' : 'أثاث صغير'}</span>
+            <h3 class="product-card-title"><a href="javascript:void(0)" onclick="openModal('${p.handle}')">${p.title}</a></h3>
+            <p class="product-card-price">${fmt(p.price)}${p.compare ? `<span class="product-card-compare">${fmt(p.compare)}</span>` : ''}</p>
+            <div class="product-card-actions">
+              <button type="button" class="btn btn-primary btn-sm btn-full" onclick="addToCart('${p.handle}')">أضف للسلة</button>
+            </div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    window.openModal = function(handle) {
+      const p = PRODUCTS.find(x => x.handle === handle);
+      if (!p) return;
+      currentModalProduct = p;
+      document.getElementById("modal-img").src = p.image;
+      document.getElementById("modal-img").alt = p.title;
+      document.getElementById("modal-type").textContent = p.type;
+      document.getElementById("modal-title").textContent = p.title;
+      document.getElementById("modal-price").innerHTML = fmt(p.price) + (p.compare ? ` <span class="product-card-compare">${fmt(p.compare)}</span>` : "");
+      document.getElementById("modal-desc").innerHTML = p.body;
+      const msg = `مرحبًا Edress، أريد طلب المنتج:\n${p.title}\nالسعر التجريبي: ${fmt(p.price)}\nالكود: ${p.sku}`;
+      document.getElementById("modal-wa-btn").href = `https://wa.me/${WA_NUM}?text=${encodeURIComponent(msg)}`;
+      document.getElementById("product-modal").hidden = false;
+    };
+
+    window.addToCart = function(handle) {
+      const existing = cart.find(c => c.handle === handle);
+      if (existing) existing.qty += 1;
+      else cart.push({ handle, qty: 1 });
+      renderCart();
+      document.getElementById("cart-drawer").hidden = false;
+    };
+
+    window.changeQty = function(handle, delta) {
+      const item = cart.find(c => c.handle === handle);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) cart = cart.filter(c => c.handle !== handle);
+      renderCart();
+    };
+
+    function renderCart() {
+      const count = cart.reduce((s, i) => s + i.qty, 0);
+      const badge = document.getElementById("cart-badge");
+      badge.textContent = count;
+      badge.hidden = count === 0;
+
+      const wrap = document.getElementById("cart-items");
+      if (!cart.length) {
+        wrap.innerHTML = `<p style="color:var(--ink-muted);">السلة فارغة حاليًا.</p>`;
+        document.getElementById("cart-subtotal").textContent = fmt(0);
+        document.getElementById("cart-wa-checkout").href = `https://wa.me/${WA_NUM}`;
+        return;
+      }
+      let total = 0;
+      const lines = ["مرحبًا Edress، أريد تأكيد الطلب التالي:"];
+      wrap.innerHTML = cart.map(c => {
+        const p = PRODUCTS.find(x => x.handle === c.handle);
+        const sub = p.price * c.qty;
+        total += sub;
+        lines.push(`- ${p.title} × ${c.qty} = ${fmt(sub)}`);
+        return `
+          <div class="drawer-item">
+            <img src="${p.image}" alt="${p.title}">
+            <div>
+              <div style="font-weight:600;font-size:0.9rem;">${p.title}</div>
+              <div style="color:var(--gold-deep);font-size:0.86rem;font-weight:700;">${fmt(sub)}</div>
+            </div>
+            <div style="display:flex;align-items:center;gap:6px;">
+              <button type="button" class="tab-btn" style="padding:4px 9px;" onclick="changeQty('${p.handle}', -1)">−</button>
+              <span>${c.qty}</span>
+              <button type="button" class="tab-btn" style="padding:4px 9px;" onclick="changeQty('${p.handle}', 1)">+</button>
+            </div>
+          </div>`;
+      }).join("");
+      lines.push(`الإجمالي التقريبي: ${fmt(total)}`);
+      document.getElementById("cart-subtotal").textContent = fmt(total);
+      document.getElementById("cart-wa-checkout").href = `https://wa.me/${WA_NUM}?text=${encodeURIComponent(lines.join("\n"))}`;
+    }
+
+    document.querySelectorAll("[data-filter]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeFilter = btn.dataset.filter;
+        document.querySelectorAll("[data-filter]").forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+        renderGrid();
+      });
+    });
+
+    document.querySelectorAll("[data-jump-filter]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const f = btn.dataset.jumpFilter;
+        const tab = document.querySelector(`[data-filter="${f}"]`);
+        if (tab) tab.click();
+        document.getElementById("catalog").scrollIntoView({ behavior: "smooth" });
+      });
+    });
+
+    document.getElementById("catalog-search").addEventListener("input", (e) => {
+      searchQuery = e.target.value.trim();
+      renderGrid();
+    });
+    document.getElementById("modal-close").addEventListener("click", () => document.getElementById("product-modal").hidden = true);
+    document.getElementById("product-modal").addEventListener("click", (e) => { if (e.target.id === "product-modal") e.target.hidden = true; });
+    document.getElementById("modal-add-btn").addEventListener("click", () => {
+      if (currentModalProduct) {
+        document.getElementById("product-modal").hidden = true;
+        addToCart(currentModalProduct.handle);
+      }
+    });
+    document.getElementById("cart-open-btn").addEventListener("click", () => document.getElementById("cart-drawer").hidden = false);
+    document.getElementById("cart-close-btn").addEventListener("click", () => document.getElementById("cart-drawer").hidden = true);
+    document.getElementById("cart-drawer").addEventListener("click", (e) => { if (e.target.id === "cart-drawer") e.target.hidden = true; });
+
+    renderGrid();
+    renderCart();
+  </script>
+</body>
+</html>
